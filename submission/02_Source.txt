@@ -1,0 +1,20 @@
+TSIS #01 - Software Engineering
+Author: Serikbaiuly Serzhan (KBTU, Information Systems)
+
+Source repository (public):
+https://github.com/Serzhan-web/Serzhan-TSIS-01
+
+Repository contents:
+- Website source: index.html, education.html, projects.html, contact.html, 404.html, assets/
+- README.md and AGENTS.md
+- Diagram sources (Mermaid): docs/diagrams/
+- Documentation: docs/
+- Automated checks: tests/run_checks.mjs
+- Submission files: submission/
+
+License: MIT (see LICENSE in the repository). No third-party code, fonts or images are used.
+
+Final code commit: ee4a57f
+
+Public website (HTTPS):
+https://24b032023.freedev.app/
