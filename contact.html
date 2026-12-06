@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Безопасные способы связи, форма обратной связи и заявление о конфиденциальности." />
+  <title>Контакты и приватность — Серікбайұлы Сержан</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <script src="assets/data/translations.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+</head>
+<body data-page="contact">
+  <a class="skip-link" href="#mainContent" data-i18n="nav.skip">Перейти к основному содержанию</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" data-internal-link>
+        <span class="brand-mark" aria-hidden="true">SS</span>
+        <span data-i18n="nav.brand">Серікбайұлы Сержан</span>
+      </a>
+
+      <div class="nav-controls">
+        <nav class="main-nav" id="mainNav" aria-label="Primary navigation">
+          <ul>
+            <li><a href="index.html" data-internal-link data-i18n="nav.home">Главная</a></li>
+            <li><a href="education.html" data-internal-link data-i18n="nav.education">Образование</a></li>
+            <li><a href="projects.html" data-internal-link data-i18n="nav.projects">Проекты</a></li>
+            <li><a href="contact.html" data-internal-link aria-current="page" data-i18n="nav.contact">Контакты</a></li>
+          </ul>
+        </nav>
+
+        <div class="lang-switcher" role="group" data-i18n-aria="nav.langLabel" aria-label="Выбор языка">
+          <button type="button" class="lang-btn" data-lang="kk" aria-pressed="false">ҚАЗ</button>
+          <button type="button" class="lang-btn" data-lang="ru" aria-pressed="true">РУС</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">ENG</button>
+        </div>
+
+        <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav" data-i18n-aria="nav.menuLabel" aria-label="Открыть или закрыть меню">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="mainContent">
+    <div class="container">
+      <div class="page-header reveal">
+        <span class="eyebrow" data-i18n="contact.eyebrow">Безопасная связь</span>
+        <h1 data-i18n="contact.title">Контакты и конфиденциальность</h1>
+        <p class="lead" data-i18n="contact.lead">
+          По вопросам учебных проектов, стажировок и сотрудничества со мной можно связаться по указанным ниже каналам.
+        </p>
+      </div>
+
+      <section class="section reveal" aria-label="Contact options">
+        <div class="grid-2">
+          <article class="card">
+            <h2 data-i18n="contact.directTitle">Прямые контакты</h2>
+            <p>
+              <strong data-i18n="contact.emailLabel">Электронная почта</strong>:<br />
+              <a href="mailto:serikbayserjan@gmail.com">serikbayserjan@gmail.com</a>
+            </p>
+            <p>
+              <strong data-i18n="contact.githubLabel">Профиль GitHub</strong>:<br />
+              <a href="https://github.com/Serzhan-web" target="_blank" rel="noopener noreferrer">https://github.com/Serzhan-web</a>
+            </p>
+
+            <div class="notice-box" id="privacy">
+              <h3 data-i18n="contact.privacyTitle">Заявление о конфиденциальности</h3>
+              <p data-i18n="contact.privacyText1">
+                Данный сайт создан в рамках учебного задания и не использует рекламные трекеры, аналитику поведения или сторонние cookie.
+              </p>
+              <p data-i18n="contact.privacyText2">
+                В соответствии с политикой приватности здесь не публикуются номер телефона, домашний адрес, ИИН, оценки и документы. В локальном хранилище браузера (localStorage) сохраняется только выбранный язык интерфейса.
+              </p>
+            </div>
+          </article>
+
+          <article class="card">
+            <h2 data-i18n="contact.formTitle">Форма обратной связи</h2>
+            <p class="section-sub" data-i18n="contact.formDesc">
+              Поля формы проверяются локально в браузере и формируют черновик письма в вашем почтовом клиенте.
+            </p>
+
+            <form id="contactForm" novalidate>
+              <div class="form-group">
+                <label for="senderName" data-i18n="contact.nameLabel">Ваше имя</label>
+                <input type="text" id="senderName" class="form-control" autocomplete="name" required aria-invalid="false" aria-describedby="errName" data-i18n-placeholder="contact.namePlaceholder" placeholder="Например: Айдар Сериков" />
+                <div class="field-error" id="errName" role="alert"></div>
+              </div>
+
+              <div class="form-group">
+                <label for="senderEmail" data-i18n="contact.emailFieldLabel">Ваш Email</label>
+                <input type="email" id="senderEmail" class="form-control" autocomplete="email" required aria-invalid="false" aria-describedby="errEmail" data-i18n-placeholder="contact.emailPlaceholder" placeholder="name@example.com" />
+                <div class="field-error" id="errEmail" role="alert"></div>
+              </div>
+
+              <div class="form-group">
+                <label for="senderSubject" data-i18n="contact.subjectLabel">Тема сообщения</label>
+                <input type="text" id="senderSubject" class="form-control" required aria-invalid="false" aria-describedby="errSubject" data-i18n-placeholder="contact.subjectPlaceholder" placeholder="Вопрос по проекту или сотрудничеству" />
+                <div class="field-error" id="errSubject" role="alert"></div>
+              </div>
+
+              <div class="form-group">
+                <label for="senderMessage" data-i18n="contact.messageLabel">Сообщение</label>
+                <textarea id="senderMessage" class="form-control" required aria-invalid="false" aria-describedby="errMessage" data-i18n-placeholder="contact.messagePlaceholder" placeholder="Введите текст сообщения (минимум 10 символов)..."></textarea>
+                <div class="field-error" id="errMessage" role="alert"></div>
+              </div>
+
+              <button type="submit" class="btn btn-primary" data-i18n="contact.submitBtn">Подготовить письмо</button>
+              <div id="formStatus" class="form-status" role="status" aria-live="polite"></div>
+            </form>
+          </article>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span data-i18n="footer.copy">© 2026 Серікбайұлы Сержан • КБТУ TSIS #01</span>
+      <div class="footer-links">
+        <a href="contact.html#privacy" data-internal-link data-i18n="footer.privacyLink">Приватность</a>
+        <a href="https://github.com/Serzhan-web" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="mailto:serikbayserjan@gmail.com">serikbayserjan@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

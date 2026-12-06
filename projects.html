@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Учебные проекты по ООП (Java) и Веб-разработке (Angular + Django), а также технические навыки." />
+  <title>Проекты и навыки — Серікбайұлы Сержан</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <script src="assets/data/translations.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+</head>
+<body data-page="proj">
+  <a class="skip-link" href="#mainContent" data-i18n="nav.skip">Перейти к основному содержанию</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" data-internal-link>
+        <span class="brand-mark" aria-hidden="true">SS</span>
+        <span data-i18n="nav.brand">Серікбайұлы Сержан</span>
+      </a>
+
+      <div class="nav-controls">
+        <nav class="main-nav" id="mainNav" aria-label="Primary navigation">
+          <ul>
+            <li><a href="index.html" data-internal-link data-i18n="nav.home">Главная</a></li>
+            <li><a href="education.html" data-internal-link data-i18n="nav.education">Образование</a></li>
+            <li><a href="projects.html" data-internal-link aria-current="page" data-i18n="nav.projects">Проекты</a></li>
+            <li><a href="contact.html" data-internal-link data-i18n="nav.contact">Контакты</a></li>
+          </ul>
+        </nav>
+
+        <div class="lang-switcher" role="group" data-i18n-aria="nav.langLabel" aria-label="Выбор языка">
+          <button type="button" class="lang-btn" data-lang="kk" aria-pressed="false">ҚАЗ</button>
+          <button type="button" class="lang-btn" data-lang="ru" aria-pressed="true">РУС</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">ENG</button>
+        </div>
+
+        <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav" data-i18n-aria="nav.menuLabel" aria-label="Открыть или закрыть меню">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="mainContent">
+    <div class="container">
+      <div class="page-header reveal">
+        <span class="eyebrow" data-i18n="projects.eyebrow">Учебное портфолио</span>
+        <h1 data-i18n="projects.title">Проекты и технические навыки</h1>
+        <p class="lead" data-i18n="projects.lead">
+          Практические курсовые проекты, реализованные в команде, и стек освоенных технологий.
+        </p>
+      </div>
+
+      <section class="section reveal" aria-label="Academic Projects">
+        <div class="grid-2">
+          <article class="card">
+            <div class="card-meta" data-i18n="projects.p1Meta">Финальный проект по ООП • Java • Тимлид</div>
+            <h2 data-i18n="projects.p1Title">Университетская информационная система (аналог Platonus)</h2>
+            <p data-i18n="projects.p1Text">
+              Информационная система для студентов и преподавателей, написанная полностью на Java с использованием UML-моделирования (StarUML) и сборки Maven. В команде из 4 человек выступал в роли тимлида и отвечал за системное ядро и интеграцию модулей.
+            </p>
+            <ul class="tag-list">
+              <li class="tag">Java</li>
+              <li class="tag">OOP</li>
+              <li class="tag">StarUML</li>
+              <li class="tag">Maven</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="card-meta" data-i18n="projects.p2Meta">Финальный проект по Веб-разработке • Angular + Django</div>
+            <h2 data-i18n="projects.p2Title">Учебная веб-платформа мини-игр</h2>
+            <p data-i18n="projects.p2Text">
+              Командный full-stack веб-проект на базе Angular и Django (REST API). Реализованы регистрация и вход пользователей, виртуальный кошелёк и игровая логика мини-игр (лото, блэкджек и рулетка).
+            </p>
+            <ul class="tag-list">
+              <li class="tag">Angular 21</li>
+              <li class="tag">Django</li>
+              <li class="tag">REST API</li>
+              <li class="tag">Python</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section reveal" aria-labelledby="skillsHeading">
+        <div class="section-head">
+          <h2 id="skillsHeading" data-i18n="projects.skillsTitle">Технические навыки</h2>
+          <p class="section-sub" data-i18n="projects.skillsSub">Инструменты и технологии, применённые в учебных и личных задачах</p>
+        </div>
+
+        <div class="grid-2">
+          <article class="card">
+            <h3 data-i18n="projects.s1Title">Программирование и Веб</h3>
+            <ul class="tag-list">
+              <li class="tag">Java (OOP)</li>
+              <li class="tag">Python / Django</li>
+              <li class="tag">Angular</li>
+              <li class="tag">HTML5 / CSS3</li>
+              <li class="tag">JavaScript (ES6+)</li>
+              <li class="tag">Algorithms &amp; DS</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3 data-i18n="projects.s2Title">Математика, 3D и Инженерия</h3>
+            <ul class="tag-list">
+              <li class="tag">Information Networks</li>
+              <li class="tag">Autodesk 3ds Max</li>
+              <li class="tag">UML / Mermaid</li>
+              <li class="tag">Git &amp; GitHub</li>
+              <li class="tag">Linear Algebra &amp; Discrete Math</li>
+              <li class="tag">Calculus &amp; Statistics</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="notice-box reveal">
+        <p data-i18n="projects.githubNote">Открытые репозитории и обновления кода доступны в моём профиле GitHub:</p>
+        <a class="btn btn-primary" href="https://github.com/Serzhan-web" target="_blank" rel="noopener noreferrer" data-i18n="projects.githubBtn">Открыть профиль GitHub</a>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span data-i18n="footer.copy">© 2026 Серікбайұлы Сержан • КБТУ TSIS #01</span>
+      <div class="footer-links">
+        <a href="contact.html#privacy" data-internal-link data-i18n="footer.privacyLink">Приватность</a>
+        <a href="https://github.com/Serzhan-web" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="mailto:serikbayserjan@gmail.com">serikbayserjan@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

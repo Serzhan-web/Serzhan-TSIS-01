@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Обучение в КБТУ, средняя школа №4 и пройденные учебные дисциплины." />
+  <title>Образование и предметы — Серікбайұлы Сержан</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <script src="assets/data/translations.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+</head>
+<body data-page="edu">
+  <a class="skip-link" href="#mainContent" data-i18n="nav.skip">Перейти к основному содержанию</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" data-internal-link>
+        <span class="brand-mark" aria-hidden="true">SS</span>
+        <span data-i18n="nav.brand">Серікбайұлы Сержан</span>
+      </a>
+
+      <div class="nav-controls">
+        <nav class="main-nav" id="mainNav" aria-label="Primary navigation">
+          <ul>
+            <li><a href="index.html" data-internal-link data-i18n="nav.home">Главная</a></li>
+            <li><a href="education.html" data-internal-link aria-current="page" data-i18n="nav.education">Образование</a></li>
+            <li><a href="projects.html" data-internal-link data-i18n="nav.projects">Проекты</a></li>
+            <li><a href="contact.html" data-internal-link data-i18n="nav.contact">Контакты</a></li>
+          </ul>
+        </nav>
+
+        <div class="lang-switcher" role="group" data-i18n-aria="nav.langLabel" aria-label="Выбор языка">
+          <button type="button" class="lang-btn" data-lang="kk" aria-pressed="false">ҚАЗ</button>
+          <button type="button" class="lang-btn" data-lang="ru" aria-pressed="true">РУС</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">ENG</button>
+        </div>
+
+        <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav" data-i18n-aria="nav.menuLabel" aria-label="Открыть или закрыть меню">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="mainContent">
+    <div class="container">
+      <div class="page-header reveal">
+        <span class="eyebrow" data-i18n="education.eyebrow">Образовательный путь</span>
+        <h1 data-i18n="education.title">Образование и пройденные предметы</h1>
+        <p class="lead" data-i18n="education.lead">
+          От средней школы №4 в родном селе до подготовки в области программной инженерии в КБТУ.
+        </p>
+      </div>
+
+      <section class="section reveal" aria-label="Institutions">
+        <div class="grid-2">
+          <article class="card">
+            <div class="card-meta" data-i18n="education.uniBadge">Текущее обучение</div>
+            <h2 data-i18n="education.uniTitle">Казахстанско-Британский технический университет (КБТУ)</h2>
+            <p><strong data-i18n="education.uniMeta">Школа информационных технологий и инженерии (ШИТиИ) • Информационные системы</strong></p>
+            <p data-i18n="education.uniText">
+              Осваиваю проектирование информационных систем, объектно-ориентированное программирование, алгоритмы, веб-разработку, сетевые технологии и математический аппарат.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card-meta" data-i18n="education.schoolBadge">Среднее образование • 2024</div>
+            <h2 data-i18n="education.schoolTitle">Средняя школа №4 (родное село)</h2>
+            <p><strong data-i18n="education.schoolMeta">Выпуск 2024 года</strong></p>
+            <p data-i18n="education.schoolText">
+              Во время учёбы в школе активно участвовал в спортивных и интеллектуальных соревнованиях по таеквондо, робототехнике и шахматам.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section reveal" aria-labelledby="coursesHeading">
+        <div class="section-head">
+          <h2 id="coursesHeading" data-i18n="education.coursesTitle">Пройденные дисциплины</h2>
+          <p class="section-sub" data-i18n="education.coursesSub">Ключевые теоретические и практические курсы, изученные в рамках программы</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <h3 data-i18n="education.c1Title">Объектно-ориентированное программирование (ООП)</h3>
+            <p data-i18n="education.c1Text">Проектирование иерархии классов на Java, инкапсуляция, наследование, полиморфизм и работа с UML-диаграммами.</p>
+          </article>
+
+          <article class="card">
+            <h3 data-i18n="education.c2Title">Алгоритмы и структуры данных</h3>
+            <p data-i18n="education.c2Text">Анализ сложности алгоритмов, классические структуры данных, алгоритмы поиска, сортировки и работы с графами.</p>
+          </article>
+
+          <article class="card">
+            <h3 data-i18n="education.c3Title">Веб-разработка</h3>
+            <p data-i18n="education.c3Text">Создание клиент-серверных веб-приложений, REST API и пользовательских интерфейсов на базе Angular и Django.</p>
+          </article>
+
+          <article class="card">
+            <h3 data-i18n="education.c4Title">Информационные сети</h3>
+            <p data-i18n="education.c4Text">Архитектура компьютерных сетей, сетевые протоколы и базовые принципы клиент-серверного взаимодействия.</p>
+          </article>
+
+          <article class="card">
+            <h3 data-i18n="education.c5Title">3D-моделирование в Autodesk 3ds Max</h3>
+            <p data-i18n="education.c5Text">Основы полигонального моделирования, построения сцен и работы с геометрией в редакторе 3ds Max.</p>
+          </article>
+
+          <article class="card">
+            <h3 data-i18n="education.c6Title">Математическая база</h3>
+            <p data-i18n="education.c6Text">Линейная алгебра, дискретная математика, математический анализ (Calculus) и статистика.</p>
+          </article>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span data-i18n="footer.copy">© 2026 Серікбайұлы Сержан • КБТУ TSIS #01</span>
+      <div class="footer-links">
+        <a href="contact.html#privacy" data-internal-link data-i18n="footer.privacyLink">Приватность</a>
+        <a href="https://github.com/Serzhan-web" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="mailto:serikbayserjan@gmail.com">serikbayserjan@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Персональный сайт Серікбайұлы Сержана, студента КБТУ (ШИТиИ, Информационные системы)." />
+  <title>Серікбайұлы Сержан — Личный сайт | КБТУ</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <script src="assets/data/translations.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#mainContent" data-i18n="nav.skip">Перейти к основному содержанию</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" data-internal-link>
+        <span class="brand-mark" aria-hidden="true">SS</span>
+        <span data-i18n="nav.brand">Серікбайұлы Сержан</span>
+      </a>
+
+      <div class="nav-controls">
+        <nav class="main-nav" id="mainNav" aria-label="Primary navigation">
+          <ul>
+            <li><a href="index.html" data-internal-link aria-current="page" data-i18n="nav.home">Главная</a></li>
+            <li><a href="education.html" data-internal-link data-i18n="nav.education">Образование</a></li>
+            <li><a href="projects.html" data-internal-link data-i18n="nav.projects">Проекты</a></li>
+            <li><a href="contact.html" data-internal-link data-i18n="nav.contact">Контакты</a></li>
+          </ul>
+        </nav>
+
+        <div class="lang-switcher" role="group" data-i18n-aria="nav.langLabel" aria-label="Выбор языка">
+          <button type="button" class="lang-btn" data-lang="kk" aria-pressed="false">ҚАЗ</button>
+          <button type="button" class="lang-btn" data-lang="ru" aria-pressed="true">РУС</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">ENG</button>
+        </div>
+
+        <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav" data-i18n-aria="nav.menuLabel" aria-label="Открыть или закрыть меню">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="mainContent">
+    <div class="container">
+      <section class="hero reveal">
+        <div class="profile-card">
+          <div class="profile-frame">
+            <img src="assets/img/profile.svg" data-i18n-alt="home.photoAlt" alt="Профильная эмблема Серікбайұлы Сержана" width="240" height="240" />
+          </div>
+          <div class="quick-links">
+            <a class="chip-link" href="https://github.com/Serzhan-web" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a class="chip-link" href="mailto:serikbayserjan@gmail.com">serikbayserjan@gmail.com</a>
+          </div>
+        </div>
+
+        <div>
+          <span class="eyebrow" data-i18n="home.eyebrow">КБТУ • ШИТиИ (SITE) • Информационные системы</span>
+          <h1 data-i18n="home.title">Привет! Я — Серікбайұлы Сержан</h1>
+          <p class="lead" data-i18n="home.lead">
+            Студент Казахстанско-Британского технического университета по специальности «Информационные системы». Интересуюсь разработкой программного обеспечения, архитектурой приложений, алгоритмами и естественными науками.
+          </p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="projects.html" data-internal-link data-i18n="home.btnProjects">Смотреть проекты</a>
+            <a class="btn btn-secondary" href="contact.html" data-internal-link data-i18n="home.btnContact">Связаться со мной</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section reveal" aria-labelledby="hobbiesHeading">
+        <div class="section-head">
+          <h2 id="hobbiesHeading" data-i18n="home.hobbiesTitle">Хобби и интересы</h2>
+          <p class="section-sub" data-i18n="home.hobbiesSub">Занятия вне учёбы, которые развивают кругозор и стратегическое мышление</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
+                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
+              </svg>
+            </div>
+            <h3 data-i18n="home.hobby1Title">Чтение книг</h3>
+            <p data-i18n="home.hobby1Text">Читаю художественные романы, научную фантастику (sci-fi) и зарубежную литературу.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="3" />
+                <path d="M12 2v3m0 14v3M4.93 4.93l2.12 2.12m9.9 9.9 2.12 2.12M2 12h3m14 0h3M4.93 19.07l2.12-2.12m9.9-9.9 2.12-2.12" />
+              </svg>
+            </div>
+            <h3 data-i18n="home.hobby2Title">Наука и кругозор</h3>
+            <p data-i18n="home.hobby2Text">Люблю читать научно-популярные статьи, слушать подкасты и изучать разные ветки науки.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="6" width="20" height="12" rx="4" />
+                <path d="M6 12h4m-2-2v4m7-2h.01m3 0h.01" />
+              </svg>
+            </div>
+            <h3 data-i18n="home.hobby3Title">Стратегические игры</h3>
+            <p data-i18n="home.hobby3Text">Нравятся сложные игры, где важны планирование, тактика и долгосрочная стратегия.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section reveal" aria-label="Achievements and future plans">
+        <div class="grid-2">
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="8" r="6" />
+                <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11" />
+              </svg>
+            </div>
+            <h2 data-i18n="home.achTitle">Достижения и активность</h2>
+            <ul class="clean-list">
+              <li data-i18n="home.ach1">2-е место на межшкольных соревнованиях по таеквондо.</li>
+              <li data-i18n="home.ach2">Участие в локальных соревнованиях по постройке роботов.</li>
+              <li data-i18n="home.ach3">Участие в локальных шахматных турнирах.</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 2 11 13" />
+                <path d="m22 2-7 20-4-9-9-4Z" />
+              </svg>
+            </div>
+            <h2 data-i18n="home.plansTitle">Планы на будущее</h2>
+            <ul class="clean-list">
+              <li data-i18n="home.plan1">Успешно завершить обучение в КБТУ, параллельно углубляя знания по профильным книгам и курсам.</li>
+              <li data-i18n="home.plan2">Довести владение английским языком до уверенного профессионального уровня.</li>
+              <li data-i18n="home.plan3">Пройти стажировку и получить опыт работы в IT-индустрии за границей.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span data-i18n="footer.copy">© 2026 Серікбайұлы Сержан • КБТУ TSIS #01</span>
+      <div class="footer-links">
+        <a href="contact.html#privacy" data-internal-link data-i18n="footer.privacyLink">Приватность</a>
+        <a href="https://github.com/Serzhan-web" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="mailto:serikbayserjan@gmail.com">serikbayserjan@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
