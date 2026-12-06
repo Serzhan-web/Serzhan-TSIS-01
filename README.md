@@ -5,7 +5,7 @@ A trilingual (Kazakh, Russian, English), responsive, accessible personal website
 ## Live Demo & Repository
 
 - **Hosting Target:** InfinityFree (HTTPS free subdomain)
-- **Public URL:** _To be filled upon InfinityFree upload (see `submission/04_Demo.txt`)_
+- **Public URL:** https://24b032023.freedev.app/
 - **Author:** Serikbaiuly Serzhan (Серікбайұлы Сержан), KBTU (SITE / ШИТиИ — Information Systems)
 
 ## Features
@@ -37,7 +37,7 @@ serzhan-tsis01/
 │   ├── data/
 │   │   └── translations.js
 │   ├── img/
-│   │   └── profile.svg
+│   │   └── profile.jpg
 │   └── js/
 │       └── app.js
 ├── docs/
@@ -78,8 +78,8 @@ node tests/run_checks.mjs
 
 1. Log in to InfinityFree and open **File Manager** -> `htdocs/`.
 2. Upload `index.html`, `education.html`, `projects.html`, `contact.html`, `404.html`, and the `assets/` directory directly into `htdocs/` (do not upload `docs/`, `tests/`, or `submission/` if you only want public site assets hosted, though keeping source clean is recommended).
-3. Verify `https://<your-subdomain>.freedev.app/` loads with HTTPS, UTF-8 Kazakh/Cyrillic characters render properly, and all pages & language switches work on desktop and mobile.
+3. Verify `https://24b032023.freedev.app/` loads with HTTPS, UTF-8 Kazakh/Cyrillic characters render properly, and all pages & language switches work on desktop and mobile.
 
 ## License & Reuse
 
-Original website code and documentation are licensed under the [MIT License](LICENSE). System fonts and custom inline SVG icons/illustrations were authored specifically for this project with no external copyrighted assets.
+Original website code and documentation are licensed under the [MIT License](LICENSE). System fonts, the author's personal portrait (`assets/img/profile.jpg`), and custom inline SVG icons were created specifically for this project with no external copyrighted assets.

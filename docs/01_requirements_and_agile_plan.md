@@ -43,7 +43,7 @@
 | **FR-06** | Switching the language on any page shall immediately update all visible text, buttons, navigation labels, `html[lang]`, `<title>`, and `<meta name="description">` without leaving the current page. | Must |
 | **FR-07** | The selected language shall persist across page navigation and reloads via `localStorage` and optional `?lang=kk|ru|en` URL query parameter. | Should |
 | **FR-08** | The contact form shall validate required fields (name, email format, subject, message length) and display localized error or confirmation feedback in the active language. | Must |
-| **FR-09** | The profile image component shall display `assets/img/profile.jpg` if present or gracefully fall back to the built-in vector avatar `assets/img/profile.svg` without broken image icons. | Should |
+| **FR-09** | The profile image component shall display the author's optimized portrait `assets/img/profile.jpg` cleanly with descriptive `alt` text and zero 404 errors. | Should |
 | **FR-10** | A custom `404.html` page shall provide localized recovery navigation back to the main site when an invalid route is opened. | Could |
 
 ---

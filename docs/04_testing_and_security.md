@@ -62,7 +62,7 @@ Automated command executed: `node tests/run_checks.mjs` -> **12 passed, 0 failed
 
 ## 5. Security & Dependability Review
 
-- **Transport Security:** Target deployment uses InfinityFree HTTPS subdomain (`https://<subdomain>.freedev.app`).
+- **Transport Security:** Target deployment uses InfinityFree HTTPS subdomain (`https://24b032023.freedev.app/`).
 - **Input Validation & XSS:** Contact form enforces client-side length/email checks, focuses the first invalid field, never injects user strings via `innerHTML`, and URL-encodes `mailto:` parameters.
 - **Secret Handling:** Zero API keys, database credentials, or passwords exist anywhere in the repository (`04_Demo.txt` excludes all personal/hosting passwords).
 - **Graceful Failure & Backup:** Custom `404.html` provides trilingual recovery navigation; source code and documentation are version-controlled in Git with meaningful commits.

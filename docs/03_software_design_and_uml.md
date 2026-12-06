@@ -3,7 +3,7 @@
 ## 1. Sitemap
 
 ```text
-/ (https://<subdomain>.freedev.app/)
+/ (https://24b032023.freedev.app/)
 ├── index.html          [Home: Bio, Hobbies, Achievements, Future Plans]
 ├── education.html      [Education: KBTU Major, School No. 4, Completed Subjects]
 ├── projects.html       [Projects & Skills: OOP Java System, Web Casino Platform, Skills]
@@ -107,7 +107,7 @@ flowchart LR
         CSS["Design System\n(assets/css/styles.css)"]
         APP["Controller\n(assets/js/app.js)"]
         I18N["Trilingual Data Store\n(assets/data/translations.js)"]
-        ASSETS["Media Assets\n(assets/img/profile.svg / .jpg)"]
+        ASSETS["Media Assets\n(assets/img/profile.jpg)"]
         LS[("localStorage\n(site_lang)")]
     end
 

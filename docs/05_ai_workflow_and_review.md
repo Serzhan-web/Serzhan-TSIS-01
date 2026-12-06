@@ -15,6 +15,7 @@
 | **5** | **Testing & Automation** | Wrote zero-dependency Node test suite (`tests/run_checks.mjs`) checking HTML, i18n parity, Kazakh letters, a11y, XSS, and privacy. | 12 automated test cases (`TC-01`..`TC-12`). | Initial `TC-08` flagged `"ИИН"` inside our own privacy notice; refined test to regex for 12-digit IDs and phone numbers. | `node tests/run_checks.mjs` (`12 passed, 0 failed`) |
 | **6** | **Visual Debugging** | Rendered desktop (`1440x900`) and mobile (`504x840`) views in headless Chrome and inspected PNG screenshots. | Identified narrow-viewport header crowding and grid overflow risk. | Added `min-width: 0`, `overflow-wrap: break-word`, and `@media (max-width: 520px)` header rules in `styles.css`. | Visual screenshot inspection (`home-kk-mobile.png`, `contact-ru-mobile.png`) |
 | **7** | **Agentic Code Review** | Reviewed full codebase against requirements, security, accessibility, and maintainability criteria. | Documented 4 accepted, 1 corrected, and 1 rejected engineering suggestions below. | Hardened `history.replaceState` and scroll-reveal fallback in `assets/js/app.js`. | Re-ran `node tests/run_checks.mjs` & Chrome screenshots |
+| **8** | **Portrait & Domain Integration** | Integrated author's personal portrait (`profile.jpg`) and InfinityFree subdomain (`24b032023.freedev.app`). | Cropped 4:5 portrait (27.5 KB), updated `index.html`, `styles.css`, `translations.js`, docs, and `04_Demo.txt`. | Initial 1:1 crop trimmed lower chin; adjusted to 4:5 (`480x600`, `224x280` frame) and removed unused `profile.svg`. | Visual image check + `node tests/run_checks.mjs` (12/12 PASS) |
 
 ---
 
@@ -41,8 +42,8 @@
 
 ### Corrected Suggestion (1)
 - **Profile Image Reference (`index.html`):**
-  - *Initial AI suggestion:* Reference `<img src="assets/img/profile.jpg" onerror="this.src='assets/img/profile.svg'">` so adding a photo later is automatic.
-  - *Correction & Evidence:* If `profile.jpg` is not yet placed in `assets/img/`, browsers emit a red HTTP 404 console error on every page load, violating the zero-broken-assets DoD criterion. Corrected HTML to reference `assets/img/profile.svg` directly (`TC-02` passes with zero missing assets), while documenting how to swap in `profile.jpg` in `README.md`.
+  - *Initial AI suggestion:* Reference `<img src="assets/img/profile.jpg" onerror="this.src='assets/img/profile.svg'">` before the photo file existed.
+  - *Correction & Evidence:* While waiting for the portrait file, referencing a missing `profile.jpg` would emit a 404 console error; initially kept `profile.svg`, then replaced it cleanly with optimized `assets/img/profile.jpg` (480x600, 27.5 KB) and removed unused `profile.svg` once the author uploaded his photo (`TC-02` PASS).
 
 ### Rejected Suggestion (1)
 - **Adding Optional PHP Authentication + Tailwind CSS CDN:**

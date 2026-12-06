@@ -2,7 +2,7 @@
 
 ## 1. InfinityFree Deployment Checklist
 
-- **Target Host:** InfinityFree (free hosting + free `.freedev.app` or InfinityFree subdomain with HTTPS).
+- **Target Host:** InfinityFree (free hosting + free subdomain `24b032023.freedev.app` with HTTPS).
 - **Files to Upload to `htdocs/`:**
   - `index.html`
   - `education.html`
@@ -10,9 +10,9 @@
   - `contact.html`
   - `404.html`
   - `assets/` (entire folder containing `css/`, `data/`, `img/`, `js/`)
-- **Launch Record (update upon upload):**
-  - **Public HTTPS URL:** `https://<your-subdomain>.freedev.app/` *(replace with actual URL in `submission/04_Demo.txt`)*
-  - **Final Commit Identifier:** Run `git rev-parse --short HEAD` after final commit
+- **Launch Record:**
+  - **Public HTTPS URL:** `https://24b032023.freedev.app/`
+  - **Final Commit Identifier:** Run `git rev-parse --short HEAD` after pushing to GitHub
   - **Launch Date:** December 06, 2026
   - **Known Hosting Limitations:** Static hosting only (no server-side Python/Django or email relay); contact form validates locally and opens `mailto:`; InfinityFree free tier enforces daily hit/inode limits and injects standard free-hosting HTTP headers.
 
@@ -26,6 +26,6 @@ Comparing the first generated prototype against the final release shows how much
 
 Throughout the process, every requirement (`FR-01`..`FR-10`, `NFR-01`..`NFR-07`) was verified using both automated checks (`node tests/run_checks.mjs`, passing 12 out of 12 tests for UTF-8 encoding, Kazakh Cyrillic characters, trilingual key parity, accessibility attributes, XSS hygiene, and privacy compliance) and multi-viewport visual rendering across Kazakh, Russian, and English. I also documented rejected and corrected AI suggestions—such as removing a speculative `profile.jpg` reference that would have triggered a 404 console error and avoiding external CSS CDNs.
 
-A few honest limitations remain. Because the site runs purely on static hosting without a backend mail server, the contact form relies on client-side validation plus the visitor's local email client (`mailto:`). Additionally, the profile currently uses a custom blue-and-black SVG emblem until I upload my personal portrait photo, and live peer testing on the InfinityFree HTTPS URL must be completed immediately after deployment. As a next improvement, I plan to replace the placeholder emblem with a compressed personal photograph, add a light-mode toggle alongside the current dark blue-black theme, and integrate a lightweight serverless form endpoint if I later migrate to a platform supporting forms.
+A few honest limitations remain. Because the site runs purely on static hosting without a backend mail server, the contact form relies on client-side validation plus the visitor's local email client (`mailto:`). Additionally, while the optimized personal portrait (`profile.jpg`) and InfinityFree domain (`https://24b032023.freedev.app/`) are integrated into the release package, live peer testing on the hosted HTTPS URL must be completed immediately after uploading to `htdocs/`. As a next improvement, I plan to add a light-mode toggle alongside the current dark blue-black theme and integrate a lightweight serverless form endpoint if I later migrate to a platform supporting forms.
 
 *(Word count: ~452 words — within the required 400–600 word range.)*

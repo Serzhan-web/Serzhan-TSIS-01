@@ -179,7 +179,7 @@ runTest("TC-12", "Performance budget: total static site asset size stays under 2
     "assets/css/styles.css",
     "assets/data/translations.js",
     "assets/js/app.js",
-    "assets/img/profile.svg",
+    "assets/img/profile.jpg",
   ];
   const totalBytes = assetFiles.reduce((sum, rel) => sum + fs.statSync(path.join(ROOT, rel)).size, 0);
   assert.ok(totalBytes < 250 * 1024, `Total payload ${totalBytes} bytes exceeds 250 KB`);

@@ -16,7 +16,7 @@ All content is authored across **Kazakh (`kk`)**, **Russian (`ru`)**, and **Engl
 
 | Asset / Resource | Location | Source / Owner | License / Permission |
 |---|---|---|---|
-| Vector Profile Monogram (`profile.svg`) | `assets/img/profile.svg` | Custom SVG created during TSIS #01 | MIT (original work; replaceable by author's `profile.jpg`) |
+| Author Portrait Photograph (`profile.jpg`) | `assets/img/profile.jpg` | Personal photograph owned by Serikbaiuly Serzhan | Author-owned personal photo (optimized 480x480 JPEG) |
 | UI Section Icons (inline SVG) | `index.html`, `education.html`, `projects.html`, `contact.html` | Custom geometric SVGs | MIT (original work, zero third-party icon packs) |
 | Typography Stack | `assets/css/styles.css` | OS system UI fonts (`Segoe UI`, `Inter`, `Roboto`, sans-serif) | Standard OS fonts (zero external font CDN requests) |
 | External Profile Link | `https://github.com/Serzhan-web` | Serikbaiuly Serzhan's own GitHub | Self-owned public profile |
@@ -47,7 +47,7 @@ All content is authored across **Kazakh (`kk`)**, **Russian (`ru`)**, and **Engl
 2. **Third-Party Privacy & Consent:** Both reviewed academic course projects were team projects. Publishing teammates' full names or photos without written consent violates Task #02 ethics rules.
    - *Mitigation:* Project cards describe only the system architecture and Serzhan's own contributions, omitting all teammate names.
 3. **Copyright & Asset Provenance:** Copying stock photos, icons, or templates without attribution risks license violations.
-   - *Mitigation:* Zero external copyrighted images or fonts are bundled; all SVG icons and `profile.svg` are original MIT-licensed assets, and the author's own portrait (`profile.jpg`) can be added directly by the author.
+   - *Mitigation:* Zero external copyrighted images or fonts are bundled; the portrait (`profile.jpg`) is owned by Serikbaiuly Serzhan and all UI SVG icons are original MIT-licensed assets.
 4. **False Claims & AI Hallucinations:** AI tools can invent fake internships, awards, GPA scores, or non-existent GitHub repositories.
    - *Mitigation:* Every factual claim on the site is traced strictly to user-provided statements and verified project archives (`oop-project`, `spongebob-naruto-to-win-clean`). Unfinished features in the team archives (e.g., planned bonus systems) are not overstated as completed.
 5. **Bias & Cultural Tone in Generated Text:** Machine translations into Kazakh or English may introduce awkward literalisms or overly boastful marketing claims.
