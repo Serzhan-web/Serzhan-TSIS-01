@@ -1,0 +1,21 @@
+sequenceDiagram
+    actor Visitor
+    participant BrowserDOM as HTML Page DOM
+    participant AppJS as app.js (Controller)
+    participant Dict as translations.js
+    participant Storage as localStorage
+
+    Visitor->>BrowserDOM: Opens page (e.g. projects.html)
+    BrowserDOM->>AppJS: DOMContentLoaded
+    AppJS->>Storage: Read saved "site_lang" or URL ?lang=
+    Storage-->>AppJS: "ru" (or default "ru")
+    AppJS->>Dict: Lookup translations["ru"]
+    Dict-->>AppJS: Localized strings, title, meta
+    AppJS->>BrowserDOM: Set html[lang]="ru", update textContent & aria-pressed
+
+    Visitor->>BrowserDOM: Clicks "ҚАЗ" button
+    BrowserDOM->>AppJS: Click event (data-lang="kk")
+    AppJS->>Storage: Save "site_lang" = "kk"
+    AppJS->>Dict: Lookup translations["kk"]
+    AppJS->>BrowserDOM: Update all [data-i18n], <title>, validation messages
+    BrowserDOM-->>Visitor: Displays Kazakh version on same page

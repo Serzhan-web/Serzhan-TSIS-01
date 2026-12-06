@@ -1,0 +1,16 @@
+flowchart LR
+    subgraph Client["Visitor Browser"]
+        HTML["Semantic Pages\n(index, education, projects, contact, 404)"]
+        CSS["Design System\n(assets/css/styles.css)"]
+        APP["Controller\n(assets/js/app.js)"]
+        I18N["Trilingual Data Store\n(assets/data/translations.js)"]
+        ASSETS["Media Assets\n(assets/img/profile.svg / .jpg)"]
+        LS[("localStorage\n(site_lang)")]
+    end
+
+    HOST["InfinityFree Static Web Server\n(HTTPS / htdocs)"] --> HTML
+    HTML --> CSS
+    HTML --> APP
+    HTML --> ASSETS
+    APP --> I18N
+    APP --> LS
