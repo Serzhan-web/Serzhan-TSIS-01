@@ -3,15 +3,14 @@ Author: Serikbaiuly Serzhan (KBTU, SITE — Information Systems)
 Date: December 06, 2026
 
 Public HTTPS URL:
-[ACTION REQUIRED: Paste your live InfinityFree HTTPS URL here after upload, e.g., https://serzhan.freedev.app/]
+https://24b032023.freedev.app/
 
 Final Commit Identifier:
-a4de693
+ee4a57f
 
 Authentication / Test Credentials:
 Not required (authentication is optional per TSIS #01 brief and intentionally omitted so zero private data is hosted).
 
 Known Limitations:
 1. Static hosting on InfinityFree does not execute a server-side mail relay; the contact form validates inputs client-side in Kazakh, Russian, and English and opens a pre-filled mailto: draft to serikbayserjan@gmail.com.
-2. The profile avatar currently uses a custom blue-and-black SVG emblem (assets/img/profile.svg) until replaced with a personal portrait photograph (profile.jpg).
-3. InfinityFree free tier limits include no Python/Django backend runtime and standard free-hosting request/inode limits.
+2. InfinityFree free tier limits include no Python/Django backend runtime and standard free-hosting request/inode limits.
