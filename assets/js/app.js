@@ -118,9 +118,13 @@
       btn.addEventListener("click", () => {
         const chosen = btn.getAttribute("data-lang");
         applyLanguage(chosen);
-        const url = new URL(window.location.href);
-        url.searchParams.set("lang", chosen);
-        window.history.replaceState({}, "", url.toString());
+        try {
+          const url = new URL(window.location.href);
+          url.searchParams.set("lang", chosen);
+          window.history.replaceState({}, "", url.toString());
+        } catch (_err) {
+          // Ignore replaceState restrictions on strict file:// origins
+        }
         clearContactErrors();
       });
     });
@@ -240,6 +244,17 @@
     const items = document.querySelectorAll(".reveal");
     if (!items.length) return;
 
+    const revealAboveFold = () => {
+      items.forEach((el) => {
+        const rect = el.getBoundingClientRect();
+        if (rect.top < window.innerHeight * 0.98) {
+          el.classList.add("is-visible");
+        }
+      });
+    };
+
+    revealAboveFold();
+
     if (!("IntersectionObserver" in window)) {
       items.forEach((el) => el.classList.add("is-visible"));
       return;
@@ -254,10 +269,19 @@
           }
         });
       },
-      { threshold: 0.08 }
+      { threshold: 0.05 }
     );
 
-    items.forEach((el) => observer.observe(el));
+    items.forEach((el) => {
+      if (!el.classList.contains("is-visible")) {
+        observer.observe(el);
+      }
+    });
+
+    // Safety fallback so content never stays hidden on slow observers or print views
+    window.setTimeout(() => {
+      items.forEach((el) => el.classList.add("is-visible"));
+    }, 600);
   }
 
   document.addEventListener("DOMContentLoaded", () => {
